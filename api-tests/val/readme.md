@@ -36,7 +36,10 @@ Enable: ENABLE_CRYPTO_PART2
 
 ### 3. Crypto Part 3
 Enable: ENABLE_CRYPTO_PART3
-    Runs: `c051 – c061`  
+    Runs: `c051 – c063` and `c066`  
+
+Note: `c064`, `c065`, `c067` and `c068` are marked `skip` in
+`dev_apis/crypto/testsuite.db`, so they are intentionally not part of this group.
 
 ---
 

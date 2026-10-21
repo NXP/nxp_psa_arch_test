@@ -74,6 +74,9 @@
     {259, &test_entry_c059},
     {260, &test_entry_c060},
     {261, &test_entry_c061},
+    {262, &test_entry_c062},
+    {263, &test_entry_c063},
+    {266, &test_entry_c066},
 #endif /* Crypto Part 3 */
 #endif
 #ifdef INITIAL_ATTESTATION

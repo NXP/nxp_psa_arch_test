@@ -433,6 +433,22 @@
 */
 //#define ARCH_TEST_HASH_RESUME
 
+/**
+ * \def ARCH_TEST_PBKDF2
+ *
+ * Enable the Password-Based Key Derivation Function 2 (PBKDF2).
+ *
+ * Requires: ARCH_TEST_HMAC, ARCH_TEST_SHA256
+ *
+ * NXP: backed by PSA_WANT_ALG_PBKDF2_HMAC, which is enabled in the default
+ * and large TF-M crypto profiles but disabled for small/medium.
+*/
+#ifndef TF_M_PROFILE_SMALL
+#ifndef TF_M_PROFILE_MEDIUM
+#define ARCH_TEST_PBKDF2
+#endif
+#endif
+
 #include "pal_crypto_config_check.h"
 
 #endif /* _PAL_CRYPTO_CONFIG_H_ */

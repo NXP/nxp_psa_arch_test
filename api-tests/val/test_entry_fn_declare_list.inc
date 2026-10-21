@@ -60,6 +60,9 @@ void test_entry_c058(val_api_t *val_api, psa_api_t *psa_api);
 void test_entry_c059(val_api_t *val_api, psa_api_t *psa_api);
 void test_entry_c060(val_api_t *val_api, psa_api_t *psa_api);
 void test_entry_c061(val_api_t *val_api, psa_api_t *psa_api);
+void test_entry_c062(val_api_t *val_api, psa_api_t *psa_api);
+void test_entry_c063(val_api_t *val_api, psa_api_t *psa_api);
+void test_entry_c066(val_api_t *val_api, psa_api_t *psa_api);
 #endif
 #ifdef INITIAL_ATTESTATION
 void test_entry_a001(val_api_t *val_api, psa_api_t *psa_api);
