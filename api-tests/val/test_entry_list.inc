@@ -43,7 +43,12 @@
     {242, &test_entry_c042},
     {243, &test_entry_c043},
     {244, &test_entry_c044},
+#if defined(ARCH_TEST_SKIP_HASH_CLONE)
+    /* Do not do hash clone tests on S2XX devices that do not have
+     * hash cloning support */
+#else
     {245, &test_entry_c045},
+#endif /* ARCH_TEST_SKIP_HASH_CLONE */
     {246, &test_entry_c046},
     {247, &test_entry_c047},
     {248, &test_entry_c048},
