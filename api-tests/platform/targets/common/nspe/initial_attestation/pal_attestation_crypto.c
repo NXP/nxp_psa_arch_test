@@ -20,6 +20,9 @@
 #define PSA_ALG_MD4 ((psa_algorithm_t)0x02000002)
 
 static uint32_t         public_key_registered;
+
+typedef psa_key_id_t psa_key_handle_t;
+
 static psa_key_handle_t public_key_handle;
 
 static inline struct q_useful_buf_c useful_buf_head(struct q_useful_buf_c buf,
