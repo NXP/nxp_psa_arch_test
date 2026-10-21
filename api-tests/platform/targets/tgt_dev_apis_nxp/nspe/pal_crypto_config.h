@@ -61,7 +61,11 @@
 #ifndef TF_M_PROFILE_MEDIUM
 #define ARCH_TEST_ECC_CURVE_SECP224R1
 #endif
+
+#ifndef TF_M_DISABLE_CRYPTO_CIPHER_MODULE_TESTS
 #define ARCH_TEST_ECC_CURVE_SECP256R1
+#endif
+
 #ifndef TF_M_PROFILE_MEDIUM
 #define ARCH_TEST_ECC_CURVE_SECP384R1
 #endif
@@ -113,8 +117,9 @@
  * Enable the generic cipher layer.
  */
 
+#ifndef TF_M_DISABLE_CRYPTO_CIPHER_MODULE_TESTS
 #define ARCH_TEST_CIPHER
-
+#endif
 /**
  * \def ARCH_TEST_ARC4
  *
@@ -319,7 +324,11 @@
  *
  * Requires: ARCH_TEST_HASH
 */
+#ifndef TF_M_PROFILE_SMALL
+#ifndef TF_M_PROFILE_MEDIUM
 #define ARCH_TEST_TLS12_PRF
+#endif
+#endif
 
 /**
  * \def ARCH_TEST_xMAC
@@ -399,7 +408,9 @@
  *
  * Enable deterministic ECDSA (RFC 6979).
 */
+#ifndef TF_M_DISABLE_CRYPTO_CIPHER_MODULE_TESTS
 #define ARCH_TEST_DETERMINISTIC_ECDSA
+#endif
 
 /**
  * \def ARCH_TEST_ECC_ASYMMETRIC_API_SUPPORT
