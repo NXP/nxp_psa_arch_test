@@ -2,20 +2,20 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2025-08-04T04:53:27Z",
+    "created": "2026-11-25T07:26:26Z",
     "creators": [
       "Organization: NXP"
     ],
-    "licenseListVersion": "3.20"
+    "licenseListVersion": "3.28"
   },
-  "name": "nxp_psa_arch_test-v25.09.00-pvw2",
+  "name": "nxp_psa_arch_test-v1.6_zephyr_4.5",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/251d1b2c-5c68-4b4a-9c54-ed554245f1d5",
+  "documentNamespace": "https://nxp.com/spdx/251a1e0b-039e-4d10-9d6f-55fe1cff35fa",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-251d1b2c-5c68-4b4a-9c54-ed554245f1d5",
+      "SPDXID": "SPDXRef-package-251a1e0b-039e-4d10-9d6f-55fe1cff35fa",
       "name": "nxp_psa_arch_test",
-      "versionInfo": "v25.09.00-pvw2",
+      "versionInfo": "v1.6_zephyr_4.5",
       "licenseConcluded": "(Apache-2.0)",
       "licenseDeclared": "(Apache-2.0)",
       "downloadLocation": "https://github.com/NXP/nxp_psa_arch_test",
@@ -25,15 +25,22 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-0b5e378e-b616-4923-b8bb-30426227538e",
+      "SPDXID": "SPDXRef-package-443817e6-2adf-42fa-abea-2e332886d276",
       "name": "ARM-software/psa-arch-tests",
-      "versionInfo": "v22.01_API1.4_ADAC_BETA",
+      "versionInfo": "v24.03_API1.6_CRYPTO_1.1.0",
       "licenseConcluded": "Apache-2.0",
       "licenseDeclared": "Apache-2.0",
+      "homepage": "https://github.com/nxp-imx/imx-smw",
       "downloadLocation": "https://github.com/zephyrproject-rtos/psa-arch-tests",
       "originator": "Organization: NXP",
       "supplier": "NOASSERTION",
-      "externalRefs": [],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/arm-software/psa-arch-tests@v24.03_API1.6_CRYPTO_1.1.0",
+          "referenceType": "purl"
+        }
+      ],
       "filesAnalyzed": false
     }
   ],
@@ -41,17 +48,12 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-251d1b2c-5c68-4b4a-9c54-ed554245f1d5"
+      "relatedSpdxElement": "SPDXRef-package-251a1e0b-039e-4d10-9d6f-55fe1cff35fa"
     },
     {
-      "spdxElementId": "SPDXRef-package-251d1b2c-5c68-4b4a-9c54-ed554245f1d5",
-      "relationshipType": "DYNAMIC_LINK",
-      "relatedSpdxElement": "SPDXRef-package-0b5e378e-b616-4923-b8bb-30426227538e"
-    },
-    {
-      "spdxElementId": "SPDXRef-package-251d1b2c-5c68-4b4a-9c54-ed554245f1d5",
+      "spdxElementId": "SPDXRef-package-251a1e0b-039e-4d10-9d6f-55fe1cff35fa",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-package-0b5e378e-b616-4923-b8bb-30426227538e"
+      "relatedSpdxElement": "SPDXRef-package-443817e6-2adf-42fa-abea-2e332886d276"
     }
   ]
 }
