@@ -2,7 +2,7 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2026-11-10T02:38:01Z",
+    "created": "2026-12-02T13:29:29Z",
     "creators": [
       "Organization: NXP"
     ],
@@ -25,16 +25,22 @@
       "filesAnalyzed": false
     },
     {
-      "SPDXID": "SPDXRef-package-0b5e378e-b616-4923-b8bb-30426227538e",
+      "SPDXID": "SPDXRef-package-443817e6-2adf-42fa-abea-2e332886d276",
       "name": "ARM-software/psa-arch-tests",
-      "versionInfo": "v22.01_API1.4_ADAC_BETA",
+      "versionInfo": "v24.03_API1.6_CRYPTO_1.1.0",
       "licenseConcluded": "Apache-2.0",
       "licenseDeclared": "Apache-2.0",
       "homepage": "https://github.com/nxp-imx/imx-smw",
       "downloadLocation": "https://github.com/zephyrproject-rtos/psa-arch-tests",
       "originator": "Organization: NXP",
       "supplier": "NOASSERTION",
-      "externalRefs": [],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/arm-software/psa-arch-tests@v24.03_API1.6_CRYPTO_1.1.0",
+          "referenceType": "purl"
+        }
+      ],
       "filesAnalyzed": false
     }
   ],
@@ -47,7 +53,7 @@
     {
       "spdxElementId": "SPDXRef-package-709add3e-ac80-4319-b6a9-153e57aa8c28",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-package-0b5e378e-b616-4923-b8bb-30426227538e"
+      "relatedSpdxElement": "SPDXRef-package-443817e6-2adf-42fa-abea-2e332886d276"
     }
   ]
 }
